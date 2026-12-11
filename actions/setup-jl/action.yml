@@ -17,6 +17,4 @@ runs:
     - name: Install Joule Studio CLI
       shell: bash
       #TODO: print version
-      env:
-        NPM_REGISTRY: ${{ inputs.npm-registry }}
-      run: npm install -g @sap/joule-work-dev-cli-early-adopters@prerelease --registry "$NPM_REGISTRY"
+      run: npm install -g @sap/joule-work-dev-cli-early-adopters@prerelease --registry ${{ inputs.npm-registry }}
